@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en"> <!-- Removed class="bg-black" -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enjoy XD - Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Font: Poppins (Replaced Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* --- Patterned Background --- */
+        html {
+            background-color: #000;
+            /* Creates a very subtle dot grid pattern */
+            background-image: radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.05) 1px, transparent 0);
+            background-size: 15px 15px;
+        }
+        /* --- End Pattern --- */
+
+        /* Apply Poppins font family */
+        body {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 300; /* Make all body text light by default */
+            color: #999; /* Set default body text color */
+        }
+
+        /* --- Page Load Animation --- */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px); /* Start 10px down */
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0); /* End at normal position */
+            }
+        }
+
+        /* Apply animation to the main container */
+        main {
+            opacity: 0; /* Start hidden */
+            animation: fadeIn 0.8s ease-out forwards; /* Run the animation */
+            animation-delay: 0.1s; /* A tiny delay to let things settle */
+        }
+        /* --- End Animation --- */
+
+        /* General Link styling */
+        a {
+            color: #fafafa; /* Brighter, whiter link color */
+            transition: color 0.2s ease-in-out;
+            text-decoration: none;
+            font-weight: 400;
+        }
+
+        a:hover {
+            color: #a0a0a0; /* Specific hover color */
+        }
+        
+        /* Special class for links inside the main bio */
+        .bio-link {
+            text-decoration: underline;
+            text-decoration-color: #444; /* Subtle underline */
+            text-underline-offset: 3px;
+            transition: all 0.2s ease;
+        }
+        .bio-link:hover {
+            color: #fff;
+            text-decoration-color: #777;
+        }
+
+        /* Section header styling */
+        .section-header {
+            color: #fafafa; /* White */
+            font-weight: 500;
+            letter-spacing: 0.05em; /* tracking-wider */
+        }
+
+        /* Blog Entry Styling */
+        .blog-entry h3 a {
+            font-weight: 500;
+        }
+
+        .blog-entry p {
+            color: #999;
+            font-weight: 300;
+        }
+
+    </style>
+</head>
+<body class="bg-black">
+
+    <!-- 
+      Main container
+      - max-w-lg: Constrains width, similar to the inspiration site
+      - mx-auto: Centers the content
+      - px-6: Horizontal padding for mobile
+      - py-20 md:py-32: Vertical padding for spacing
+    -->
+    <main class="max-w-lg mx-auto px-6 py-20 md:py-32">
+        
+        <!-- Header: Name and Title -->
+        <header class="mb-12">
+            <h1 class="text-3xl font-bold text-[#fafafa] mb-2">Enjoy XD</h1>
+            <p class="text-lg font-light">Filmmaker by Day. Tech Explorer by Night.</p>
+        </header>
+
+        <!-- About Me Section: Expanded "Blog-Style" Intro -->
+        <section class="mb-12">
+            <div class="leading-relaxed space-y-4">
+                <p>
+                    Welcome to my corner of the web. My stage name is Enjoy XD (and good luck finding my real one). My life is basically a split-personality movie.
+                    By day, I'm a <a href="https://www.instagram.com/hey.dumbo/reels" target="_blank" rel="noopener noreferrer" class="bio-link">filmmaker and video editor</a>, wrangling pixels for brands and obsessing over that <em>one</em> perfect frame.
+                </p>
+                <p>
+                    By night, the lab coat comes on (metaphorically... mostly). I'm a tech explorer. I play with hardware until the magic smoke comes out, dive headfirst into cybersecurity rabbit holes, and try to figure out what makes people tick (a.k.a. "human engineering").
+                </p>
+                <p>
+                    At my core, I'm a problem-solver. But for me, "problem-solving" isn't a boring corporate buzzword. It's a puzzle. It's the thrill of the chase. "How do you bypass this filter?" is the same question as "How do you make this video edit hit harder?" Both are about finding a clever, creative solution to a complex system. That's the 'human engineering' I love—finding the logic, the flaw, or the story inside.
+                </p>
+                <p>
+                    This "problem-solver" mindset means I'm not a "read the summary" kind of person. I need to know <em>how it works</em>. Whether it's the beautiful math of a rocket launch, the "how-did-they-not-see-that" logic of an <a href="https://telegra.ph/SQL-Injection-Advanced-SQL-Injection-12-02" target="_blank" rel="noopener noreferrer" class="bio-link">advanced SQL injection</a>, or the messy, glorious chaos of the <a href="https://telegra.ph/Google-monopoly-killing-open-web--ad-blockers-10-13" target="_blank" rel="noopener noreferrer" class="bio-link">open web</a>. 
+                    I'm here to learn, build, and hopefully not short-circuit the house.
+                </p>
+                 <p>
+                    This site is a breakdown of my adventures. A portfolio of curiosity. Dig in.
+                </p>
+            </div>
+        </section>
+
+        <!-- Main Content Section -->
+        <section>
+            <h2 class="text-sm uppercase font-semibold section-header mb-8">My Work & Musings</h2>
+            
+            <div class="space-y-8">
+                
+                <!-- Blog Entry: covid19india.org -->
+                <div class="blog-entry">
+                    <h3 class="text-xl text-[#fafafa] mb-1">
+                        <a href="https://covid19india.org/" target="_blank" rel="noopener noreferrer">covid19india.org</a>
+                    </h3>
+                    <p class="text-sm text-gray-500 mb-3">Project / Public Data</p>
+                    <p class="leading-relaxed">
+                        One of the most meaningful and intense projects I've ever been a part of. This was a massive, open-source volunteer effort to bring sane, validated data to an entire nation in crisis. It was a testament to what a bunch of determined nerds can do from their laptops. Incredibly proud of this.
+                    </p>
+                </div>
+
+                <!-- Blog Entry: RF Clown v2 -->
+                <div class="blog-entry">
+                    <h3 class="text-xl text-[#fafafa] mb-1">
+                        <a href="https://telegra.ph/RF-Clown-v2-The-Wireless-Beast-Just-Got-a-Turbo-Boost-11-16" target="_blank" rel="noopener noreferrer">RF Clown v2: The Wireless Beast</a>
+                    </h3>
+                    <p class="text-sm text-gray-500 mb-3">Project / Hardware</p>
+                    <p class="leading-relaxed">
+                        Behold, the 'Wireless Beast!' This is my build-log for the RF Clown v2. Because why <em>not</em> turbo-boost a wireless exploration tool? This is my love for hardware and exploring the invisible radio-wave ocean we all swim in. (P.S. It just looks cool, doesn't it?)
+                    </p>
+                </div>
+
+                <!-- Blog Entry: Advanced SQL Injection -->
+                <div class="blog-entry">
+                    <h3 class="text-xl text-[#fafafa] mb-1">
+                        <a href="https://telegra.ph/SQL-Injection-Advanced-SQL-Injection-12-02" target="_blank" rel="noopener noreferrer">Advanced SQL Injection</a>
+                    </h3>
+                    <p class="text-sm text-gray-500 mb-3">Writing / Cybersecurity</p>
+                    <p class="leading-relaxed">
+                        Nothing like a hackathon to sharpen your skills. This post is a deep-dive into advanced SQL injection. It's my process for moving past the basic '1=1' and getting into the <em>really</em> fun stuff. This is the 'how' and 'why' of digital lockpicking.
+                    </p>
+                </div>
+
+                <!-- Blog Entry: Google Monopoly -->
+                <div class="blog-entry">
+                    <h3 class="text-xl text-[#fafafa] mb-1">
+                        <a href="https://telegra.ph/Google-monopoly-killing-open-web--ad-blockers-10-13" target="_blank" rel="noopener noreferrer">The Open Web & Ad Blockers</a>
+                    </h3>
+                    <p class="text-sm text-gray-500 mb-3">Writing / Tech Analysis</p>
+                    <p class="leading-relaxed">
+                        A few thoughts on the giants who rule our digital kingdoms. Here, I wrote about Google's monopoly and the silent war on ad-blockers. It's a critical look at the systems we live in and a love letter to the 'open web' I fell in love with.
+                    </p>
+                </div>
+
+                <!-- Concluding thought -->
+                <p class="mt-12 text-gray-400 italic">
+                    ...and there are countless other things I've done. Some are in my Instagram highlights, and some are just in my brain.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Footer / Contact -->
+        <footer class="mt-20 pt-10 border-t border-gray-800">
+            <p class="leading-relaxed">
+                If interested in knowing more, email me at 
+                <a href="mailto:vi@xeea.net" class="bio-link">vi@xeea.net</a>.
+            </p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
